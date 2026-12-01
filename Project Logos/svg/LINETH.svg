@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 367 82">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #27282d;
+      }
+
+      .cls-2 {
+        fill: #707f7f;
+      }
+    </style>
+  </defs>
+  <!-- Generator: Adobe Illustrator 28.7.1, SVG Export Plug-In . SVG Version: 1.2.0 Build 142)  -->
+  <g>
+    <g id="Layer_1">
+      <path class="cls-2" d="M38.7,0L15.2,40.8l23.6,40.9C17.2,80.6,0,62.7,0,40.8S17.2,1.1,38.7,0Z"/>
+      <path class="cls-2" d="M81.8,40.8c0,21.9-17.2,39.7-38.7,40.9l23.6-40.9L43.1,0c21.6,1.1,38.7,19,38.7,40.8Z"/>
+      <path class="cls-1" d="M332.3,67h-10.6V15h10.6v21.3h24.1V15h10.6v52h-10.6v-21.3h-24.1v21.3Z"/>
+      <path class="cls-1" d="M298.7,67h-10.6V24.4h-15.9v-9.4h42.5v9.4h-16v42.6Z"/>
+      <path class="cls-1" d="M265.4,67h-34.6V15h34.6v9.4h-24v11.9h23.3v9.4h-23.3v11.9h24v9.4Z"/>
+      <path class="cls-1" d="M211.4,49.4V15h10.6v52h-10.3l-25.6-34.3v34.3h-10.6V15h10.3l25.6,34.4Z"/>
+      <path class="cls-1" d="M166.7,67h-10.6V15h10.6v52Z"/>
+      <path class="cls-1" d="M147.6,67h-34.6V15h10.6v42.6h24v9.4Z"/>
+    </g>
+  </g>
+</svg>
