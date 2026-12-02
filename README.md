@@ -47,6 +47,7 @@ A few files carry a suffix:
 - [Hyperledger Indy](projects/hyperledger-indy/)
 - [Hyperledger Iroha](projects/hyperledger-iroha/)
 - [Hyperledger Solang](projects/hyperledger-solang/)
+- [IBC](projects/ibc/)
 - [Iguazu](projects/iguazu/)
 - [LINETH](projects/lineth/)
 - [Lockness](projects/lockness/)
