@@ -1,7 +1,6 @@
 # LF Decentralized Trust Logos
 
-This repository holds the official artwork for LF Decentralized Trust, its projects, and its community groups, in standard formats. It replaces the shared Google Drive folder as the canonical copy.
-
+This repository holds the official artwork for LF Decentralized Trust, its projects, and its community groups, in standard formats.
 Project logos come in PNG and SVG, in three layouts and three colour versions:
 
 - **Layouts:** `horizontal` (icon beside the name), `stacked` (icon above the name) and `icon` (the mark alone, without the name).
